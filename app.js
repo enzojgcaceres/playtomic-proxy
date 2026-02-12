@@ -857,7 +857,8 @@ app.post("/crear-reserva-manager", async (req, res) => {
         registrations: [
           {
             merchant_player_id: merchant_player_id,
-            name: player_name
+            // name: player_name
+            name: `${player_name} - (${email}) - (${phone})`
           },
           {}, // Playtomic suele esperar objetos vacíos para los huecos restantes
           {},
